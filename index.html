@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Movistar/Duki/</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body>
+    <!-- barra de navegacion -->
+ <header>
+        <nav class="navbar">
+            <a href="#" class="logo">
+            <img src="img/logo movistar arena.png" alt="Movistar Arena Logo">
+            </a>
+            
+          <div class="navcontainer">
+    <!-- BOTÓN HAMBURGUESA -->
+    <button class="hamburger-btn" id="hamburgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    
+    <!-- MENÚ COMPLETO - Todos los enlaces juntos -->
+    <ul class="nav-list" id="mainNav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shows">Shows</a></li>
+        <li><a href="#como-llegar">Cómo llegar</a></li>
+        <li><a href="#contacto">Tu opinion</a></li>
+        <!-- Separador visual -->
+        <li class="nav-separator"></li>
+        <!-- Botones de auth dentro del mismo menú -->
+        <li class="auth-item"><a href="#" class="auth-link login-link">Iniciar Sesión</a></li>
+        <li class="auth-item"><a href="#" class="auth-link register-link">Registrarse</a></li>
+    </ul>
+    
+    <!-- BOTONES AUTH ORIGINALES - Solo para desktop -->
+    <ul class="auth-buttons">
+        <li><a href="#">Iniciar Sesión</a></li>
+        <li><a href="#">Registrarse</a></li>
+    </ul>
+</div>
+</header>
+
+   <!-- home -->
+
+<main class="hero" id="home">
+        <!-- imagen fondo -->
+        <div class="background-image">
+            <img src="img/duki imagen blanco  y negro 2.png" alt="Duki">
+        </div>
+        
+        <!-- contenido -->
+        <div class="hero-content centered-content">
+            <div class="text-content">
+                <h1 class="highlight-text">
+                    (NO) te pierdas <br>
+                    el show del /AÑO/
+                </h1>
+                
+                <img class="duki-logo" src="img/logo duki tour.png" alt="Duki Tour">
+                
+                <h2 class="subtitle">
+                    El sonido de una generación encuentra su voz en un solo lugar.<br>
+                    Todas las canciones. Toda la energía. Una sola noche.
+                </h2>
+                
+                <div class="date-ticket">
+                    <h3 class="fecha">15.11.24</h3>
+                    <a href="#shows" class="ticket-button">Comprar entradas</a>
+                </div>
+            </div>
+        </div>
+</main>
+
+<section class="proximos-shows" id="shows">
+    <div>
+        <h2 class="section-title">Próximos Shows</h2>
+        <p class="section-subtitle">Mira a tu artista preferido en estas<br>fechas disponibles</p>
+        
+        <!-- Aquí debe ir el contenedor de los shows -->
+        <div class="shows-grid">
+            <!-- show 3 -->
+            <div class="show-card"
+            data-desc="Entrada Viernes 15/11 20:00-22:00 / Zona: Campo Delantero"
+            data-articulo="Entrada 20:00-22:00">
+                <div class="show-image">
+                    <img src="img/duki show.png" alt="Artista 3">
+                </div>
+                <div class="show-info">
+                    <h3 class="artist-name">//Entrada 20:00-22:00//</h3>
+                    <p class="show-date">$70.000</p>
+                    <p class="show-info-text">Más info...</p>
+                    <button class="comprar-btn">Comprar</button>
+                </div>
+            </div>
+        </div> <!-- Cierra .shows-grid -->
+
+        <a href="#como-llegar" class="boton-como-llegar">
+            ¿Cómo llego?
+        </a>
+    </div> <!-- Cierra el div principal -->
+</section>
+
+<!-- Sección Merch -->
+<section class="merch-section" id="merch">
+    <div class="container-merch">
+        <h2 class="section-title">Merch Oficial</h2>
+        <p class="section-subtitle">Solo para aquellos que los representa<br>el sonido del mejor artista.</p>
+        
+        <div class="merch-grid">
+            <!-- Producto 1 - DEJA ESPACIO PARA TU IMAGEN -->
+            <div class="merch-card"
+            data-desc="Gorra oficial del tour Duki - Ajustable - Color negro - Talla única"
+            data-articulo="Gorra New Era 9FORTY">
+                <div class="merch-image">
+                    <!-- ESPACIO PARA IMAGEN 1 -->
+                    <img src="img/merch1.png" alt="Merch Duki 1" class="merch-img">
+                    <!-- CAMBIA 'merch-1.jpg' por tu archivo -->
+                </div>
+                <div class="merch-info">
+                    <h3 class="merch-name">//Gorra New Era<br>9FORTY//</h3>
+                    <p class="merch-price">$60.000</p>
+                    <p class="merch-desc">Más info...</p>
+                    <button class="comprar-btn merch-comprar">Comprar</button>
+                </div>
+            </div>
+            
+            <!-- Producto 2 - DEJA ESPACIO PARA TU IMAGEN -->
+            <div class="merch-card"
+            data-desc="Remera 100% algodón - Estampado premium - Talles S a XXL - Lavado a máquina"
+            data-articulo="Remera Didi Roja">
+                <div class="merch-image">
+                    <!-- ESPACIO PARA IMAGEN 2 -->
+                    <img src="img/merch2.png" alt="Merch Duki 2" class="merch-img">
+                    <!-- CAMBIA 'merch-2.jpg' por tu archivo -->
+                </div>
+                <div class="merch-info">
+                    <h3 class="merch-name">//Remera<br>Didi Roja//</h3>
+                    <p class="merch-price">$25.000</p>
+                    <p class="merch-desc">Más info...</p>
+                    <button class="comprar-btn merch-comprar">Comprar</button>
+                </div>
+            </div>
+            
+            <!-- Producto 3 - DEJA ESPACIO PARA TU IMAGEN -->
+            <div class="merch-card"
+            data-desc="Vinilo edición limitada - Incluye póster exclusivo - 12 pulgadas - Ameri Tour"
+            data-articulo="Vinilo Ameri">
+                <div class="merch-image">
+                    <!-- ESPACIO PARA IMAGEN 3 -->
+                    <img src="img/merch3.png" alt="Merch Duki 3" class="merch-img">
+                    <!-- CAMBIA 'merch-3.jpg' por tu archivo -->
+                </div>
+                <div class="merch-info">
+                    <h3 class="merch-name">//Vinilo<br>Ameri//</h3>
+                    <p class="merch-price">$40.000</p>
+                    <p class="merch-desc">Más info...</p>
+                    <button class="comprar-btn merch-comprar">Comprar</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- BOTÓN ELIMINADO - Aquí iba el "Ver tienda completa" -->
+    </div>
+</section>
+
+<!-- como llegar seccion -->
+<section class="como-llegar" id="como-llegar">
+    <div class="container-content-como-llegar">
+        <h2 class="section-title">¿Cómo llegar?</h2>
+        
+        <div class="mapa-transporte">
+            <!-- mapa -->
+            <div class="mapa-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.4120177336204!2d-58.4481337!3d-34.5937415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5eb6fb40a93%3A0x1fcab11b62b55896!2sMovistar%20Arena!5e0!3m2!1ses!2sar!4v1758414817529!5m2!1ses!2sar" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="mapa-iframe">
+                </iframe>
+            </div>
+            
+            <!-- Transporte -->
+            <div class="transporte-container">
+                <h3 class="transporte-title">Medios de Transporte</h3>
+                
+                <div class="transporte-grid">
+                    <div class="transporte-item">
+                        <h4>Tren</h4>
+                        <p>Línea Urquiza<br>Estación Federico Lacroze</p>
+                    </div>
+                    
+                    <div class="transporte-item">
+                        <h4>Subte</h4>
+                        <p>Línea B<br>Estación Dorrego</p>
+                    </div>
+                    
+                    <div class="transporte-item">
+                        <h4>Tren</h4>
+                        <p>San Martín<br>Estación Villa Crespo</p>
+                    </div>
+                    
+                    <div class="transporte-item">
+                        <h4>Colectivos</h4>
+                        <p>34, 42, 55, 63, 78, 87, 93, 111, 176, 19, 47, 65, 71, 76, 90, 99, 108, 109, 110, 127, 166</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- seccion opinion -->
+<section class="dejanos-opinion" id="contacto">
+    <div class="container">
+        <h2 class="section-title">Dejanos tu opinión</h2>
+        
+        <form class="opinion-form">
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="mensaje">Mensaje...</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+            
+            <div class="form-buttons">
+                <button type="reset" class="btn-borrar">Borrar</button>
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.querySelector('.opinion-form');
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const nombre = document.getElementById('nombre').value;
+        const email = document.getElementById('email').value;
+        const mensaje = document.getElementById('mensaje').value;
+        
+        if (nombre && email && mensaje) {
+           
+            alert('¡Gracias por tu opinión! Tu mensaje ha sido enviado.');
+            form.reset();
+        } else {
+            alert('Por favor, completa todos los campos.');
+        }
+    });
+});
+</script>
+
+   <!-- footer -->
+<footer class="footer-simple">
+    <div class="footer-container">
+        <p class="footer-address">
+            Humboldt 450 | Villa Crespo, Ciudad Autónoma de Buenos Aires, Argentina
+        </p>
+        <p class="footer-copyright">
+            Copyright © 2024. Movistar Arena. Todos los derechos reservados.
+        </p>
+    </div>
+</footer>
+
+<!-- ===== MODAL DE COMPRA WIREFRAME ===== -->
+<div class="modal-overlay" id="modalOverlay" style="display: none;">
+    <div class="modal-container">
+        <!-- Header del modal estilo wireframe -->
+        <div class="modal-header-wireframe">
+            <h2 class="modal-title-wireframe">Completa tu compra</h2>
+            <div class="modal-price-display-wireframe">
+                <span class="modal-price-amount-wireframe">$60.000</span>
+                <span class="modal-product-name-wireframe">//Gorra New Era9FORTY//</span>
+            </div>
+        </div>
+        
+        <!-- Contenido del modal -->
+        <div class="modal-content-wireframe">
+            <!-- Formulario de datos estilo wireframe -->
+            <div class="modal-form-section-wireframe">
+                <h3 class="form-title-wireframe">Rellena con tus datos</h3>
+                
+                <form id="purchaseFormWireframe">
+                    <!-- Campo NOMBRE - Estilo wireframe -->
+                    <div class="form-group-wireframe">
+                        <label for="customerNameWireframe" class="form-label-wireframe">NOMBRE Y APELLIDO</label>
+                        <input type="text" id="customerNameWireframe" name="customerName" required 
+                               class="form-input-wireframe" placeholder="">
+                        <div class="form-line-wireframe"></div>
+                    </div>
+                    
+                    <!-- Campo EMAIL - Estilo wireframe -->
+                    <div class="form-group-wireframe">
+                        <label for="customerEmailWireframe" class="form-label-wireframe">EMAIL</label>
+                        <input type="email" id="customerEmailWireframe" name="customerEmail" 
+                               class="form-input-wireframe email-predefined-wireframe" 
+                               value="ejemplo@gmail.com" required>
+                        <div class="form-line-wireframe"></div>
+                    </div>
+                    
+                    <!-- Botón de compra -->
+                    <button type="submit" class="modal-btn-wireframe">
+                        CONTINUAR CON LA COMPRA
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =========================================== -->
+<!-- MODAL 1: DATOS PERSONALES -->
+<!-- =========================================== -->
+<div class="modal-overlay-duki" id="modalDuki">
+    <div class="modal-container-duki">
+
+        <!-- LADO IZQUIERDO -->
+        <div class="modal-left-duki">
+            <div class="modal-image-duki" id="modalImage"></div>
+            <p class="modal-description-duki" id="modalDesc">
+                Descripción del artículo...
+            </p>
+            <h3 class="modal-article-title" id="modalArticle">// Artículo //</h3>
+        </div>
+
+        <!-- LADO DERECHO -->
+        <div class="modal-right-duki">
+            <h2 class="modal-title-duki">Completá tu compra</h2>
+            
+            <div class="modal-price-row">
+                <input type="text" id="modalPrice" readonly class="modal-price-input">
+                <input type="number" id="modalCantidad" class="modal-unit" value="1" min="1">
+            </div>
+
+            <h3 class="modal-form-title">Rellena con tus datos</h3>
+
+            <form id="formDatosPersonales">
+                <label class="modal-label">Nombre y Apellido</label>
+                <input type="text" class="modal-input" id="inputNombre" required>
+
+                <label class="modal-label">Email</label>
+                <input type="email" class="modal-input" id="inputEmail" placeholder="Ejemplo@gmail.com" required>
+
+                <label class="modal-label">Dirección de Envío</label>
+                <input type="text" class="modal-input" id="inputDireccion" required>
+
+                <div class="modal-buttons">
+                    <button type="button" id="cerrarModal" class="modal-btn-cerrar">Cerrar</button>
+                    <button type="submit" class="modal-btn-enviar">Continuar al Pago</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- =========================================== -->
+<!-- MODAL 2: DATOS DE PAGO -->
+<!-- =========================================== -->
+<div class="modal-overlay-duki" id="modalPago" style="display: none;">
+    <div class="modal-container-duki">
+        
+        <!-- LADO IZQUIERDO -->
+        <div class="modal-left-duki">
+            <div class="modal-image-duki" id="modalImagePago"></div>
+            <p class="modal-description-duki" id="modalDescPago"></p>
+            <h3 class="modal-article-title" id="modalArticlePago"></h3>
+        </div>
+        
+        <!-- LADO DERECHO -->
+        <div class="modal-right-duki">
+            <h2 class="modal-title-duki">Llena tus datos</h2>
+            
+            <div class="modal-price-row">
+                <input type="text" id="modalPricePago" readonly class="modal-price-input">
+                <input type="number" id="modalCantidadPago" class="modal-unit" value="1" min="1">
+            </div>
+            
+            <form id="formDatosPago">
+                <h3 class="modal-form-title">Forma de Pago</h3>
+                
+                <label class="modal-label">Núm. de Tarjeta</label>
+                <input type="text" class="modal-input" id="inputTarjeta" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                
+                <label class="modal-label">Nombre del Titular</label>
+                <input type="text" class="modal-input" id="inputTitular" placeholder="Como aparece en la tarjeta" required>
+                
+                <div class="fila-datos-pago">
+                    <div class="columna-fecha">
+                        <label class="modal-label">Fecha de Nacimiento</label>
+                        <input type="text" class="modal-input" id="inputFechaNac" placeholder="dd/mm/aaaa" required>
+                        <small class="hint-text">día/mes/año</small>
+                    </div>
+                    
+                    <div class="columna-codigo">
+                        <label class="modal-label">Código de Seguridad</label>
+                        <input type="text" class="modal-input" id="inputCodigoSeguridad" placeholder="123" maxlength="3" required>
+                    </div>
+                </div>
+                
+                <div class="modal-buttons">
+                    <button type="button" id="cerrarModalPago" class="modal-btn-cerrar">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="modal-btn-enviar">
+                        Comprar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- =========================================== -->
+<!-- MODAL 3: CONFIRMACIÓN / HISTORIAL -->
+<!-- =========================================== -->
+<div class="modal-overlay-duki" id="modalConfirmacion" style="display: none;">
+    <div class="modal-container-duki">
+        
+        <!-- LADO IZQUIERDO (Misma estructura) -->
+        <div class="modal-left-duki">
+            <div class="modal-image-duki" id="modalImageConfirmacion"></div>
+            <p class="modal-description-duki" id="modalDescConfirmacion"></p>
+            <h3 class="modal-article-title" id="modalArticleConfirmacion"></h3>
+        </div>
+        
+        <!-- LADO DERECHO - DOS VISTAS EN EL MISMO MODAL -->
+        <div class="modal-right-duki">
+            
+            <!-- VISTA 1: CONFIRMACIÓN (visible por defecto) -->
+            <div id="vistaConfirmacion">
+                <h2 class="modal-title-duki" style="text-align: center; margin-bottom: 20px;">Finalizaste tu compra</h2>
+                
+                <div class="confirmacion-content">
+                    <!-- Texto alineado al centro -->
+                    <div class="confirmacion-texto">
+                        <p class="confirmacion-mensaje" style="text-align: center;">
+                            ¡Muchas gracias por tu compra!<br>
+                            Recibiste un email con los detalles de tu compra.
+                        </p>
+                        <p class="confirmacion-detalle" style="text-align: center;">
+                            Revisa tu compra, o sal de este menú para ver el sistema de Compra.
+                        </p>
+                    </div>
+                    
+                    <!-- Botones VISTA 1 -->
+                    <div class="confirmacion-buttons">
+                        <button type="button" id="verHistorial" class="modal-btn-cerrar">
+                            Ver historial
+                        </button>
+                        <button type="button" id="cerrarTodo" class="modal-btn-enviar">
+                            Cerrar
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- VISTA 2: HISTORIAL (oculta por defecto) -->
+            <div id="vistaHistorial" style="display: none;">
+                <h2 class="modal-title-duki" style="text-align: left; margin-bottom: 20px;">Historial de compra</h2>
+                
+                <div class="historial-content">
+                    <!-- Resumen de la compra -->
+                    <div class="resumen-compra-historial">
+                        <h3 class="resumen-title">Resumen de tu compra:</h3>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Producto:</span>
+                            <span class="resumen-valor" id="historialProducto"></span>
+                        </div>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Cantidad:</span>
+                            <span class="resumen-valor" id="historialCantidad"></span>
+                        </div>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Total:</span>
+                            <span class="resumen-valor" id="historialTotal"></span>
+                        </div>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Envío a:</span>
+                            <span class="resumen-valor" id="historialDireccion"></span>
+                        </div>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Fecha:</span>
+                            <span class="resumen-valor" id="historialFecha"></span>
+                        </div>
+                        <div class="resumen-item">
+                            <span class="resumen-label">Estado:</span>
+                            <span class="resumen-valor" style="color: #4CAF50;">✓ Confirmada</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Botones VISTA 2 -->
+                    <div class="historial-buttons">
+                        <button type="button" id="volverAConfirmacion" class="modal-btn-cerrar">
+                            ← Volver
+                        </button>
+                        <button type="button" id="cerrarDesdeHistorial" class="modal-btn-enviar">
+                            Cerrar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// ============================================
+// SISTEMA DE 3 MODALES - VERSIÓN COMPLETA
+// ============================================
+
+let productoActual = {
+    precio: '',
+    imagen: '',
+    descripcion: '',
+    articulo: '',
+    cantidad: 1,
+    datosCliente: {}
+};
+
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('Sistema de 3 modales cargado');
+    
+    // ============================================
+    // 1. ABRIR PRIMER MODAL
+    // ============================================
+    document.querySelectorAll('.comprar-btn, .merch-comprar').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            
+            try {
+                const card = btn.closest('.merch-card, .show-card');
+                if (!card) return;
+                
+                // Obtener datos del producto
+                const precioElement = card.querySelector('.merch-price, .show-date');
+                const precio = precioElement ? precioElement.textContent : '$0';
+                
+                const imgElement = card.querySelector('img');
+                const imagen = imgElement ? imgElement.src : '';
+                
+                const nombreElement = card.querySelector('.merch-name, .artist-name');
+                const nombreProducto = nombreElement ? nombreElement.textContent : 'Producto';
+                
+                const descripcion = card.getAttribute('data-desc') || 'Descripción no disponible';
+                const articuloNombre = card.getAttribute('data-articulo') || nombreProducto;
+                
+                // Actualizar primer modal
+                document.getElementById('modalPrice').value = precio;
+                document.getElementById('modalCantidad').value = 1;
+                document.getElementById('modalDesc').textContent = descripcion;
+                document.getElementById('modalArticle').textContent = `// ${articuloNombre} //`;
+                
+                if (imagen) {
+                    document.getElementById('modalImage').innerHTML = 
+                        `<img src="${imagen}" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">`;
+                }
+                
+                // Guardar datos en variable global
+                productoActual = {
+                    precio: precio,
+                    imagen: imagen,
+                    descripcion: descripcion,
+                    articulo: articuloNombre,
+                    cantidad: 1,
+                    datosCliente: {}
+                };
+                
+                // Mostrar primer modal
+                document.getElementById('modalDuki').style.display = "flex";
+                document.body.style.overflow = "hidden";
+                
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error al cargar el producto. Intenta nuevamente.');
+            }
+        });
+    });
+    
+    // ============================================
+    // 2. CERRAR PRIMER MODAL
+    // ============================================
+    document.getElementById('cerrarModal').addEventListener('click', () => {
+        document.getElementById('modalDuki').style.display = "none";
+        document.body.style.overflow = "";
+    });
+    
+    document.getElementById('modalDuki').addEventListener('click', (e) => {
+        if (e.target === document.getElementById('modalDuki')) {
+            document.getElementById('modalDuki').style.display = "none";
+            document.body.style.overflow = "";
+        }
+    });
+    
+    // ============================================
+    // 3. FORMULARIO 1 → MODAL 2
+    // ============================================
+    document.getElementById('formDatosPersonales').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validar campos
+        const nombre = document.getElementById('inputNombre').value.trim();
+        const email = document.getElementById('inputEmail').value.trim();
+        const direccion = document.getElementById('inputDireccion').value.trim();
+        
+        if (!nombre || !email || !direccion) {
+            alert('Por favor, completa todos los campos antes de continuar.');
+            return;
+        }
+        
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            alert('Por favor, ingresa un email válido.');
+            document.getElementById('inputEmail').focus();
+            return;
+        }
+        
+        // Guardar datos del cliente
+        productoActual.datosCliente = { nombre, email, direccion };
+        productoActual.cantidad = parseInt(document.getElementById('modalCantidad').value) || 1;
+        
+        // Cerrar modal 1
+        document.getElementById('modalDuki').style.display = "none";
+        
+        // Preparar modal 2
+        setTimeout(() => {
+            document.getElementById('modalPricePago').value = productoActual.precio;
+            document.getElementById('modalCantidadPago').value = productoActual.cantidad;
+            document.getElementById('modalDescPago').textContent = productoActual.descripcion;
+            document.getElementById('modalArticlePago').textContent = `// ${productoActual.articulo} //`;
+            
+            if (productoActual.imagen) {
+                document.getElementById('modalImagePago').innerHTML = 
+                    `<img src="${productoActual.imagen}" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">`;
+            }
+            
+            document.getElementById('inputTitular').value = productoActual.datosCliente.nombre;
+            
+            // Mostrar modal 2
+            document.getElementById('modalPago').style.display = "flex";
+        }, 100);
+    });
+    
+    // ============================================
+    // 4. FORMULARIO 2 → MODAL 3
+    // ============================================
+    document.getElementById('formDatosPago').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validar campos de pago
+        const tarjeta = document.getElementById('inputTarjeta').value.trim();
+        const titular = document.getElementById('inputTitular').value.trim();
+        const fechaNac = document.getElementById('inputFechaNac').value.trim();
+        const codigo = document.getElementById('inputCodigoSeguridad').value.trim();
+        
+        if (!tarjeta || !titular || !fechaNac || !codigo) {
+            alert('Por favor, completa todos los campos de pago.');
+            return;
+        }
+        
+        // Validar tarjeta
+        const tarjetaLimpia = tarjeta.replace(/\s/g, '');
+        if (tarjetaLimpia.length < 15 || tarjetaLimpia.length > 16 || isNaN(tarjetaLimpia)) {
+            alert('El número de tarjeta debe tener 15 o 16 dígitos numéricos.');
+            document.getElementById('inputTarjeta').focus();
+            return;
+        }
+        
+        // Validar código de seguridad
+        if (codigo.length !== 3 || isNaN(codigo)) {
+            alert('El código de seguridad debe tener 3 dígitos.');
+            document.getElementById('inputCodigoSeguridad').focus();
+            return;
+        }
+        
+        // Validar fecha
+        const fechaRegex = /^\d{2}\/\d{2}\/\d{4}$/;
+        if (!fechaRegex.test(fechaNac)) {
+            alert('Por favor, ingresa la fecha en formato dd/mm/aaaa.');
+            document.getElementById('inputFechaNac').focus();
+            return;
+        }
+        
+        // Cerrar modal 2
+        document.getElementById('modalPago').style.display = "none";
+        
+        // Preparar modal 3 - SIEMPRE empezar en VISTA 1
+        setTimeout(() => {
+            // Copiar imagen y datos
+            if (productoActual.imagen) {
+                document.getElementById('modalImageConfirmacion').innerHTML = 
+                    `<img src="${productoActual.imagen}" style="width:100%;height:100%;object-fit:cover;border-radius:15px;">`;
+            }
+            
+            document.getElementById('modalDescConfirmacion').textContent = productoActual.descripcion;
+            document.getElementById('modalArticleConfirmacion').textContent = `// ${productoActual.articulo} //`;
+            
+            // Asegurar que la VISTA 1 esté visible y VISTA 2 oculta
+            document.getElementById('vistaConfirmacion').style.display = 'block';
+            document.getElementById('vistaHistorial').style.display = 'none';
+            
+            // Mostrar modal 3
+            document.getElementById('modalConfirmacion').style.display = "flex";
+        }, 100);
+    });
+    
+    // ============================================
+    // 5. BOTONES CANCELAR/VOLVER
+    // ============================================
+    // Cancelar en modal 2 → volver a modal 1
+    document.getElementById('cerrarModalPago').addEventListener('click', function() {
+        document.getElementById('modalPago').style.display = "none";
+        document.body.style.overflow = "";
+        
+        setTimeout(() => {
+            document.getElementById('modalDuki').style.display = "flex";
+        }, 100);
+    });
+    
+    // Cerrar al hacer clic fuera en modal 2
+    document.getElementById('modalPago').addEventListener('click', function(e) {
+        if (e.target === this) {
+            this.style.display = "none";
+            document.body.style.overflow = "";
+            
+            setTimeout(() => {
+                document.getElementById('modalDuki').style.display = "flex";
+            }, 100);
+        }
+    });
+    
+    // ============================================
+    // 6. MODAL 3 - DOS VISTAS (CONFIRMACIÓN / HISTORIAL)
+    // ============================================
+
+    // Botón "Ver historial" en VISTA 1 → muestra VISTA 2
+    document.getElementById('verHistorial').addEventListener('click', function() {
+        // Ocultar vista confirmación, mostrar vista historial
+        document.getElementById('vistaConfirmacion').style.display = 'none';
+        document.getElementById('vistaHistorial').style.display = 'block';
+        
+        // Llenar datos del historial
+        const precioNum = parseInt(productoActual.precio.replace(/[^0-9]/g, '')) || 0;
+        const total = precioNum * productoActual.cantidad;
+        const totalFormateado = '$' + total.toLocaleString('es-AR');
+        
+        // Obtener fecha actual
+        const ahora = new Date();
+        const fechaFormateada = ahora.toLocaleDateString('es-AR', {
+            day: '2-digit',
+            month: '2-digit',
+            year: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+        
+        document.getElementById('historialProducto').textContent = productoActual.articulo;
+        document.getElementById('historialCantidad').textContent = productoActual.cantidad;
+        document.getElementById('historialTotal').textContent = totalFormateado;
+        document.getElementById('historialDireccion').textContent = productoActual.datosCliente.direccion;
+        document.getElementById('historialFecha').textContent = fechaFormateada;
+    });
+
+    // Botón "Volver" en VISTA 2 → vuelve a VISTA 1
+    document.getElementById('volverAConfirmacion').addEventListener('click', function() {
+        document.getElementById('vistaHistorial').style.display = 'none';
+        document.getElementById('vistaConfirmacion').style.display = 'block';
+    });
+
+    // Botón "Cerrar" en VISTA 2
+    document.getElementById('cerrarDesdeHistorial').addEventListener('click', function() {
+        document.getElementById('modalConfirmacion').style.display = "none";
+        document.body.style.overflow = "";
+        
+        // Resetear todo
+        document.getElementById('formDatosPersonales').reset();
+        document.getElementById('formDatosPago').reset();
+        
+        productoActual = {
+            precio: '',
+            imagen: '',
+            descripcion: '',
+            articulo: '',
+            cantidad: 1,
+            datosCliente: {}
+        };
+    });
+
+    // Botón "Cerrar" en VISTA 1
+    document.getElementById('cerrarTodo').addEventListener('click', function() {
+        document.getElementById('modalConfirmacion').style.display = "none";
+        document.body.style.overflow = "";
+        
+        // Resetear formularios
+        document.getElementById('formDatosPersonales').reset();
+        document.getElementById('formDatosPago').reset();
+        
+        // Resetear producto
+        productoActual = {
+            precio: '',
+            imagen: '',
+            descripcion: '',
+            articulo: '',
+            cantidad: 1,
+            datosCliente: {}
+        };
+    });
+
+    // Cerrar al hacer clic fuera en modal 3
+    document.getElementById('modalConfirmacion').addEventListener('click', function(e) {
+        if (e.target === this) {
+            this.style.display = "none";
+            document.body.style.overflow = "";
+        }
+    });
+    
+    // ============================================
+    // 7. FORMATO AUTOMÁTICO
+    // ============================================
+    // Formato para tarjeta
+    document.getElementById('inputTarjeta').addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+        let formatted = '';
+        
+        for (let i = 0; i < value.length; i++) {
+            if (i > 0 && i % 4 === 0) {
+                formatted += ' ';
+            }
+            formatted += value[i];
+        }
+        
+        e.target.value = formatted.substring(0, 19);
+    });
+    
+    // Formato para fecha
+    document.getElementById('inputFechaNac').addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\D/g, '');
+        
+        if (value.length >= 2) {
+            value = value.substring(0, 2) + '/' + value.substring(2);
+        }
+        if (value.length >= 5) {
+            value = value.substring(0, 5) + '/' + value.substring(5, 9);
+        }
+        
+        e.target.value = value.substring(0, 10);
+    });
+    
+    console.log('✅ Sistema de 3 modales configurado');
+});
+</script>
+
+<script>
+// SCROLL SUAVE MEJORADO - VERSIÓN FUNCIONAL
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('Script de scroll suave cargado');
+    
+    // Función para scroll suave
+    function smoothScrollTo(targetId) {
+        const targetElement = document.getElementById(targetId);
+        if (!targetElement) {
+            console.log('Elemento no encontrado:', targetId);
+            return;
+        }
+        
+        const navbarHeight = 70;
+        const targetPosition = targetElement.offsetTop - navbarHeight;
+        
+        window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+        });
+        
+        console.log('Scrolling a:', targetId, 'posición:', targetPosition);
+    }
+    
+    // Aplicar a TODOS los enlaces que empiecen con #
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', function(e) {
+            // Solo si no es un enlace vacío
+            if (this.getAttribute('href') !== '#') {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                smoothScrollTo(targetId);
+            }
+        });
+    });
+    
+    // Verificar que los elementos existen
+    console.log('Enlaces encontrados:', document.querySelectorAll('a[href^="#"]').length);
+    
+    // Mensaje de depuración
+    const sections = ['home', 'shows', 'merch', 'como-llegar', 'contacto'];
+    sections.forEach(section => {
+        if (document.getElementById(section)) {
+            console.log('Sección encontrada:', section);
+        } else {
+            console.log('Sección NO encontrada:', section);
+        }
+    });
+});
+</script>
+
+
+<script>
+// ============================================
+// MENÚ HAMBURGUESA CORREGIDO - UN SOLO MENÚ
+// ============================================
+
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navList = document.getElementById('mainNav');
+    
+    if (hamburgerBtn && navList) {
+        hamburgerBtn.addEventListener('click', function(e) {
+            e.stopPropagation();
+            this.classList.toggle('active');
+            navList.classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        navList.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', function() {
+                if (window.innerWidth <= 768) {
+                    hamburgerBtn.classList.remove('active');
+                    navList.classList.remove('active');
+                }
+            });
+        });
+        
+        // Cerrar menú al hacer clic fuera
+        document.addEventListener('click', function(event) {
+            const isClickInside = navList.contains(event.target) || 
+                                 hamburgerBtn.contains(event.target);
+            
+            if (!isClickInside && window.innerWidth <= 768) {
+                hamburgerBtn.classList.remove('active');
+                navList.classList.remove('active');
+            }
+        });
+        
+        // Cerrar menú al cambiar el tamaño de la ventana
+        window.addEventListener('resize', function() {
+            if (window.innerWidth > 768) {
+                hamburgerBtn.classList.remove('active');
+                navList.classList.remove('active');
+            }
+        });
+    }
+});
+</script>
+
+</body>
+</html>
